@@ -706,7 +706,7 @@ export interface BandaConfig {
     /** os shows à escolha da casa */
     lados: {
       lado: string
-      /** A, B, C: a letra grande do card */
+      /** I, II, III: o numeral grande do card */
       letra: string
       nome: string
       resumo: string
@@ -903,8 +903,8 @@ export const bandas: BandaConfig[] = [
     nome: 'DJ Sebastian K',
     tipo: 'dj',
     resumo:
-      'Rock psicodélico em três shows: Lado A internacional, Lado B ' +
-      'brasileiro e a festa Indie Psicodélico',
+      'Rock psicodélico em três shows: Internacional, Nacional e a festa ' +
+      'Indie Psicodélico',
     genero: 'Discotecagem de rock psicodélico',
     carimbo: 'DJ da festa',
     cidade: 'Joinville/SC',
@@ -918,9 +918,9 @@ export const bandas: BandaConfig[] = [
 
     sonoridade:
       'Curadoria por época: cada bloco é uma fase da psicodelia, e a música ' +
-      'conta uma história do começo ao fim da noite. O Lado A é a ' +
-      'psicodelia internacional, com Beatles do Sgt. Pepper\'s, Pink Floyd ' +
-      'de 1967 a 1975 e o Dark Side of the Moon inteiro no final. O Lado B ' +
+      'conta uma história do começo ao fim da noite. O Internacional é a ' +
+      'psicodelia de fora, com Beatles do Sgt. Pepper\'s, Pink Floyd ' +
+      'de 1967 a 1975 e o Dark Side of the Moon inteiro no final. O Nacional ' +
       'é a psicodelia brasileira, de Tropicália, Mutantes, Secos & Molhados, ' +
       'Raul, Jorge Ben, Novos Baianos e Clube da Esquina. O Indie ' +
       'Psicodélico é a festa: Tame Impala, Arctic Monkeys, Lana Del Rey, ' +
@@ -1017,8 +1017,8 @@ export const bandas: BandaConfig[] = [
         'mantém o clima. O formato se ajusta ao horário da casa.',
       lados: [
         {
-          lado: 'Lado A',
-          letra: 'A',
+          lado: 'Internacional',
+          letra: 'I',
           nome: 'Psicodelia internacional, para ouvir',
           resumo:
             'Beatles do Sgt. Pepper\'s, Pink Floyd de 1967 a 1975 e o Dark ' +
@@ -1056,8 +1056,8 @@ export const bandas: BandaConfig[] = [
           nota: 'Antes do set, 1h30 de curadoria dos anos 60. Depois, 1h30 de anos 70 para descer da viagem.',
         },
         {
-          lado: 'Lado B',
-          letra: 'B',
+          lado: 'Nacional',
+          letra: 'II',
           nome: 'Psicodelia brasileira, para ouvir e cantar',
           resumo:
             'Tropicália, Mutantes, Secos & Molhados, Raul, Jorge Ben, Novos ' +
@@ -1104,7 +1104,7 @@ export const bandas: BandaConfig[] = [
         },
         {
           lado: 'Indie Psicodélico',
-          letra: 'C',
+          letra: 'III',
           nome: 'A festa, para dançar',
           resumo:
             'Tame Impala, Arctic Monkeys, The Last Shadow Puppets, Lana Del ' +
@@ -1178,7 +1178,7 @@ export const bandas: BandaConfig[] = [
           'Luz baixa, se possível',
         ],
         clima: [
-          'Lados A e B: volume de conversa, ninguém precisa gritar',
+          'Internacional e Nacional: volume de conversa, ninguém precisa gritar',
           'Indie Psicodélico: volume de pista',
           'Montagem antes da casa abrir',
           'Arte de divulgação no padrão Golden Eye para o Instagram do bar',
@@ -1188,7 +1188,7 @@ export const bandas: BandaConfig[] = [
         titulo: 'Escolha a noite e mande a data',
         texto:
           'Noite completa: curadoria de abertura, set ao vivo de 4h e ' +
-          'curadoria de saída. Lado A, Lado B ou Indie Psicodélico, à escolha ' +
+          'curadoria de saída. Internacional, Nacional ou Indie Psicodélico, à escolha ' +
           'da casa. Cachê e media kit pelo WhatsApp.',
         extras: [
           'Formato híbrido, com teclado ou baixo ao vivo: sob consulta.',
